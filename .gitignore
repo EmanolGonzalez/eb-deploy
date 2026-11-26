@@ -17,3 +17,13 @@ assets/observability/
 # Paquete de transferencia generado por scripts/pack-transfer.sh
 transfer/
 dist/
+
+# =============================================================================
+# Secret keys (defense in depth - never commit private material)
+# =============================================================================
+*.pem
+*.key
+*.pfx
+*.p12
+private-key*
+
